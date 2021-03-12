@@ -1,4 +1,4 @@
-### Pet Store ![](https://br.pinterest.com/pin/327355466658722752/)
+### PET STORE
 
 Inovador, criativo e fácil, a Pet Store veio para dar um novo sentido à vida pet. Uma diversidade de produtos que seu pet quer e precisa em um lugar! 
 
